@@ -1,0 +1,9 @@
+data/
+_work/
+_checkpoints/
+experiments/
+logs/
+.ipynb_checkpoints/
+__pycache__/
+*.npy
+*.npz

@@ -1,0 +1,26 @@
+model:
+  name: sf19_79k_e3_finetune
+  layout: shared_mirror
+  act: relu
+  hidden: 128
+  hidden2: 32
+  scale: 100.0
+data:
+  train: data/train_sf19_79k.npz
+  val: data/val.npz
+  train_cp_key: cp
+  val_cp_key: cp
+  train_wdl_key: wdl
+  val_wdl_key: wdl
+  clip_cp: 2000
+train:
+  epochs: 5
+  batch: 4096
+  lr: 0.0002
+  lr_min: 2.0e-05
+  weight_decay: 1.0e-05
+  huber_beta: 2.0
+  wdl_weight: 0.0
+  seed: 15
+  threads: 2
+out_dir: experiments/sf19_79k_e3_finetune_5ep

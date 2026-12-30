@@ -1,0 +1,61 @@
+{
+  "status": "migration_completed",
+  "created_utc": "2026-12-29T15:59:15.170476+00:00",
+  "source": "/content/drive/MyDrive/NovaZeroNNUE_RESTORED",
+  "destination": "/content/drive/MyDrive/NovaZero_Phase15_E3_STANDALONE",
+  "datasets": {
+    "data/train.npz": {
+      "size": 242455186,
+      "sha256": "5e63e8e7f3142bb01ed10faac6ac3e7e986b8a463b69248215cb89115926389b"
+    },
+    "data/val.npz": {
+      "size": 6228646,
+      "sha256": "c9dae1cc1e7ddc69225905738fd6bd9c173bd3792263524309aafc04afbdb897"
+    },
+    "data/test_v4.npz": {
+      "size": 2332336,
+      "sha256": "ac6d7265cc3021c376ffe275af0117b33d9d829041b2208ca0db6a47e8344323"
+    },
+    "data/test_b3.npz": {
+      "size": 2566636,
+      "sha256": "32f8fca596b16ff7b7813df8f40dfeeebdf6547aaebcad3f8d182dc311473962"
+    },
+    "data/test_b4_clean.npz": {
+      "size": 2809516,
+      "sha256": "ef5e4844684d909c865d3a0dacf26abb0c118db5ff272095d796080d9da33d80"
+    }
+  },
+  "baseline": {
+    "data/train.npz": {
+      "size": 242455186,
+      "sha256": "5e63e8e7f3142bb01ed10faac6ac3e7e986b8a463b69248215cb89115926389b"
+    },
+    "data/val.npz": {
+      "size": 6228646,
+      "sha256": "c9dae1cc1e7ddc69225905738fd6bd9c173bd3792263524309aafc04afbdb897"
+    },
+    "baselines/e3_114881/nnue.nz15": {
+      "size": 459560,
+      "sha256": "95c13d08ecd8cf96c18e31261edbcbf0d781cb98bc991d5d9589a74dd3242da3"
+    },
+    "baselines/e3_114881/model.pt": {
+      "size": 462589,
+      "sha256": "a1f5c9181a880e3113cbf40e3e0323df2c358288c569b55c4951efed1b250a55"
+    },
+    "baselines/e3_114881/model_card.json": {
+      "size": 3943,
+      "sha256": "18b5c3dcf2fe33ea540965c90f24cbc7aad383b0cd25575b53e73a94ca1fdff1"
+    }
+  },
+  "phase15_source_file_count": 17,
+  "phase15_artifact_file_count": 155,
+  "phase13_runner": "COPIED_VERIFIED",
+  "phase13_opening_bank": "COPIED_VERIFIED",
+  "engine_files": [
+    "Makefile",
+    "board.hpp",
+    "nnue.hpp",
+    "search.hpp",
+    "uci.cpp"
+  ]
+}
